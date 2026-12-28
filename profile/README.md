@@ -2,9 +2,9 @@
 
 Formally verified GPU kernel compilers, open-source MCP security tooling, multi-agent coding handoff benchmarks, and verifiable Docker evaluation suites.
 
-We build reproducible, zero-dependency, Apache-2.0 AI systems infrastructure in the open — publishing only physically measured hardware numbers, deterministic verifier suites, and replayable formal proofs.
+We build reproducible, zero-dependency, Apache 2.0-NC (`LicenseRef-Apache-2.0-NC`, source-available: Apache-2.0 terms with Section 10 No Claude exclusion) AI systems infrastructure in the open — publishing only physically measured hardware numbers, deterministic verifier suites, and replayable formal proofs.
 
-## Open-Source Repositories (Apache-2.0)
+## Public Repositories (Apache 2.0-NC / Source-Available)
 
 | Repository | What it does | Quick Install | Live Surface |
 | --- | --- | --- | --- |
